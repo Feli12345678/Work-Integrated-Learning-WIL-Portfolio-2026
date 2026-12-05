@@ -16,7 +16,11 @@ I added a Back button to the blog article page so that users could easily go bac
 ---
 
 ## 06 November 2026 
+I added a search bar to the Blogs section of the Zonke.me website so that users could find articles more easily. The search bar displays suggestions from the available blog article titles as users type. Users can also enter keywords to search for articles. This helped me understand how search features can make it easier for users to find information on a website.
 
+**Evidence:** 
+
+<img width="990" height="244" alt="Screenshot 2026-12-05 at 22 38 04" src="https://github.com/user-attachments/assets/6f9106e1-1a88-4d27-ab49-1ac5dc67cce3" />
 
 ---
 
