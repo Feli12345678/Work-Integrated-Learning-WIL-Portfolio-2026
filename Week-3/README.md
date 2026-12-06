@@ -1,7 +1,7 @@
 # Week 3
 
 ## 16 October 2026 
-
+I spent time understanding how the routes for the Zonke.me blog section worked. I looked at how the routes connected users to different blog pages and their content. I also went through the existing route file to understand how the blog pages were accessed. This gave me a better understanding of how Laravel routing works and how it helps users move around the blog section.
 
 ---
 
