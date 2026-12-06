@@ -15,8 +15,8 @@
 
 ---
 
-## 05 October 2026 
-
+## 05 October 2026 – Introduction to Website Customisation
+I was introduced to the website customisation stage of the Zonke software reengineering project at Tobb Technologies. I learned about the planned changes to the existing website and the work expected in the next stage. This helped me understand the role of customisation in software reengineering.
 
 ---
 
