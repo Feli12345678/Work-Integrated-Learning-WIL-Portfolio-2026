@@ -1,12 +1,12 @@
 # Week 2
 
 ## 25 September 2026 
-I arranged the freelancer profiles and job opportunities clearly so users could find the information they needed more easily. I also made sure the website layout was easy to follow and navigate
+I explored the code for the Zonke.me blog page to understand how it worked. I looked at how the article titles, pictures and descriptions were displayed on the website. I also looked at the Laravel Blade file used for the blog page. This helped me understand how the code is used to display blog content on a website.
 
 ---
 
 ## 28 September 2026 
-
+I went through the tasks for the Zonke.me project to understand what needed to be done next. I looked at the planned website improvements and the features that still needed attention. This helped me get a clearer idea of the work ahead and what I needed to focus on during the project.
 
 ---
 
