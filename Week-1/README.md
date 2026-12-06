@@ -1,4 +1,3 @@
-<img width="585" height="1266" alt="IMG_8900" src="https://github.com/user-attachments/assets/6ba22180-ab59-4a54-bd98-d50808c43076" /># Week 1 Logbook (11 September – 21 September 2026)
 
 ## 11 September 2026 
 I used CoxyWallet on the Cardano Preprod test network to practise making blockchain transactions. I sent tADA to two different wallet addresses, minted tokens and bought and sold digital assets such as music and videos on Coxy Market.Using the Task Verifier, I completed 18 out of 20 tasks. This gave me practical experience using a Cardano wallet and managing digital assets.
