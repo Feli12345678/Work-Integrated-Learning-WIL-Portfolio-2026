@@ -1,3 +1,4 @@
+# Week 1
 
 ## 11 September 2026 
 I used CoxyWallet on the Cardano Preprod test network to practise making blockchain transactions. I sent tADA to two different wallet addresses, minted tokens and bought and sold digital assets such as music and videos on Coxy Market.Using the Task Verifier, I completed 18 out of 20 tasks. This gave me practical experience using a Cardano wallet and managing digital assets.
