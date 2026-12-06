@@ -1,7 +1,7 @@
 # Week 2
 
 ## 25 September 2026 
-
+I arranged the freelancer profiles and job opportunities clearly so users could find the information they needed more easily. I also made sure the website layout was easy to follow and navigate
 
 ---
 
