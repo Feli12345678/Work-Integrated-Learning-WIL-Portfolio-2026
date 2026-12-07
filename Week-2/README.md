@@ -6,9 +6,8 @@ I explored the code for the Zonke.me blog page to understand how it worked. I lo
 ---
 
 ## 28 September 2026
-**Evidence:**  <img width="762" height="798" alt="Unknown" src="https://github.com/user-attachments/assets/ba2603f3-6e40-4d7b-91de-c6947424f733" /> 
 
-
+**Evidence:**  <img width="678" height="653" alt="1" src="https://github.com/user-attachments/assets/7b47a5cd-7ec2-480a-82d0-ec819de44714" /> <img width="1000" height="816" alt="Unknown" src="https://github.com/user-attachments/assets/f2750291-f90a-4366-bbd4-26fc28c42b05" /> <img width="762" height="798" alt="Unknown" src="https://github.com/user-attachments/assets/ba2603f3-6e40-4d7b-91de-c6947424f733" /> 
 
 ---
 
