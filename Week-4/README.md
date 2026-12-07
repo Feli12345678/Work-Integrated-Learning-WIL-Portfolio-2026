@@ -1,7 +1,7 @@
 # Week 4
 
 ## 02 November 2026 - Back button
-I added a Back button to the blog article page so that users could easily go back to the previous page. I used JavaScript and Laravel Blade to add the button. After adding it, I tested it by opening an article and using the button to return to the Blogs page. This helped me understand how the Back button works and gave me more practice using JavaScript on a website.
+I implemented a Back button to the blog article page so that users could easily go back to the previous page. I used JavaScript and Laravel Blade to add the button. After adding it, I tested it by opening an article and using the button to return to the Blogs page. This helped me understand how the Back button works and gave me more practice using JavaScript on a website.
 
 **Evidence:**
 
