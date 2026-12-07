@@ -6,6 +6,7 @@ I explored the code for the Zonke.me blog page to understand how it worked. I lo
 ---
 
 ## 28 September 2026
+**Evidence:**  <img width="762" height="798" alt="Unknown" src="https://github.com/user-attachments/assets/ba2603f3-6e40-4d7b-91de-c6947424f733" /> 
 
 
 
