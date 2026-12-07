@@ -5,8 +5,9 @@ I explored the code for the Zonke.me blog page to understand how it worked. I lo
 
 ---
 
-## 28 September 2026 
-I went through the tasks for the Zonke.me project to understand what needed to be done next. I looked at the planned website improvements and the features that still needed attention. This helped me get a clearer idea of the work ahead and what I needed to focus on during the project.
+## 28 September 2026
+
+
 
 ---
 
