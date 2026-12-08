@@ -1,13 +1,21 @@
 # Work-Integrated Learning (WIL) Portfolio — Felicity Mashaba
 
-- **Name:** Felicity Mashaba
-- **Role:** Software Development & IT Support Intern
-- **Placement:** Tobb Technologies
-- **Period:** September 2026 – November 2026
-- **Supervisor:** [Supervisor Name]
+- **Name:** Felicity Lungelo Mashaba
+- **Qualification**: Higher Certificate in Information Technology
+- **Institution**: Richfield Graduate Institute of Technology
+- **Position**: Student Software Developer
+- **Placement:** Tobb Technologies (Pty) Ltd
+- **Location**: Ormonde, Johannesburg, South Africa
+- **WIL Period:** September 2026 – November 2026
+- **Supervisor:** Mr Sibanda
 
-## Professional Summary
-Junior Software Developer and IT Support Intern at **Tobb Technologies**, experienced in full-stack Laravel Blade front-end development, JavaScript UI enhancements, and workstation hardware/system diagnostics. Passionate about building intuitive user interfaces and maintaining reliable IT infrastructure through structured testing and clear technical documentation.
+## Professional Introduction
+
+I am an Information Technology student at Richfield Graduate Institute of Technology, currently doing my Work-Integrated Learning (WIL) at Tobb Technologies. During my time at the company, I have had the opportunity to learn and gain practical experience in different areas of IT, including software development, website customisation, hardware testing, computer investigations and blockchain technology.
+
+I worked on different tasks that helped me understand how things are done in a real working environment. These included making website updates, testing computer hardware, investigating technical problems and using different tools to complete my tasks. I also documented the work I did as part of my learning.
+
+This portfolio contains the work I completed during my WIL placement, the projects I worked on and the skills and knowledge I gained along the way.
 
 ---
 
@@ -23,9 +31,9 @@ Junior Software Developer and IT Support Intern at **Tobb Technologies**, experi
 
 ## Featured Proof of Work
 
-| Autocomplete Blog Search | Save Article Bookmark (`localStorage`) | Cardano Preprod Task Verifier |
+| Autocomplete Blog Search | Save Article  | Cardano Preprod Task Verifier |
 | :---: | :---: | :---: |
-| ![Autocomplete Search](./assets/zonke-autocomplete-search.png) | ![Save Article](./assets/zonke-save-article.png) | ![Task Verifier](./assets/coxywallet-task-verifier.png) |
+| ![Autocomplete Search](./assets/zonke-autocomplete-search.png) | ![Save Article](./assets/zonke-save-article.png) | 
 
 ---
 
@@ -38,23 +46,29 @@ Junior Software Developer and IT Support Intern at **Tobb Technologies**, experi
 
 ---
 
-## Projects Overview
-- [**Zonke.me Platform Contributions**](./Projects/Zonke-Contribution) — Rebranded legacy sections to Zonke and built 4 interactive blog features (Back button, autocomplete search, `localStorage` bookmarking, and Recent Articles).
-- [**Dell Vostro 260 System Investigation**](./Projects/Computer-Investigations) — Audited workstation hardware, OS, security, and network health using Linux CLI diagnostic tools.
-- [**Workstation & Peripheral Hardware Testing**](./Projects/Hardware-Testing-Report) — Isolated component faults across 3 desktop system units and 3 keyboards through systematic hardware testing.
-- [**Tobb Technologies Digital Marketing Campaign**](./Projects/Tobb-Marketing-Campaign) — Created targeted social media copy, outreach email templates, and promotional graphics for client acquisition.
+## Projects and Contributions
+
+- [**Zonke.me Website Developme**](./Projects/Zonke-Contribution) — Worked on improving the Zonke website, mainly the blog section. The changes included a Back button, search suggestions, saving articles and showing recently viewed articles.
+
+- [**Computer Investigation**](./Projects/Computer-Investigations) — Checked the hardware and software on office computers. I also looked at their security, network connections and possible causes of slow performance.
+
+- [**Hardware Testing**](./Projects/Hardware-Testing-Report) — Tested three desktop computers and three keyboards to find out which components were working and which had faults.
+
+- [**Digital Marketing Campaign**](./Projects/Tobb-Marketing-Campaign) — Helped prepare social media posts, email templates and promotional graphics for Tobb Technologies.
 
 ---
 
 ## Key Achievements
-- **Shipped 4 Interactive Front-End Features:** Built and locally verified autocomplete search, `localStorage` article bookmarking, Back navigation, and a Recent Articles grid on Zonke.me.
-- **Standardized Platform Branding:** Updated legacy "Olance" references across core Laravel Blade templates (`facility.blade.php`, `faq.blade.php`) and refactored Flexbox layouts.
-- **100% Hardware Fault Isolation:** Diagnosed all hardware issues across 6 physical units (3 desktop boxes and 3 keyboards) and produced full root-cause audit reports.
-- **90% Blockchain Verification Score:** Completed 18 out of 20 Cardano Preprod wallet and digital asset test tasks using CoxyWallet and Task Verifier.
 
+- **Zonke.me Website:** Implemented four features to the blog section: search suggestions, saving articles, a Back button and a section for recently viewed articles. I tested the features locally to check that they worked.
+
+- **Website Updates:** Updated some of the old "Olance" names to "Zonke" in the website files, including `facility.blade.php` and `faq.blade.php`. I also made some changes to the page layouts.
+
+- **Hardware Testing:** Tested three desktop computers and three keyboards. I managed to identify the problems with the different components and record my findings.
+
+- **CoxyWallet Testing:** Completed 18 out of 20 tasks using CoxyWallet on the Cardano Preprod network. I used Task Verifier to test wallet functions and digital asset activities.
 ---
 
 ## Contact Details
-- **GitHub:** [https://github.com](https://github.com)
-- **Email:** [your.email@example.com]
-- **LinkedIn:** [https://linkedin.com]
+- **GitHub:** https://github.com/Feli12345678
+- **Email:** felistamash333.email@gmail.com
