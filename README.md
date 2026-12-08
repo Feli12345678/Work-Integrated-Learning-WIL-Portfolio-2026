@@ -6,7 +6,7 @@
 **Position:** Student IT Software Developer<br>
 **Placement:** Tobb Technologies (Pty) Ltd<br>
 **Location:** 7 Gold Reef Road, Ormonde, 2190, Johannesburg, South Africa<br>
-**WIL Period:** September 2026 – November 2026<br
+**WIL Period:** September 2026 – November 2026<br>
 **Supervisor:** Mr Bernard Sibanda<br>
 
 
