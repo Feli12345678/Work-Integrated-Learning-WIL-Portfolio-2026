@@ -1,14 +1,3 @@
-# Daily Log — 2026-10-02
+# 02 10 2026
 
-## Tasks Completed
-- Refined layout alignment across Zonke.me homepage sections using CSS Flexbox.
-- Adjusted freelancer profile cards and content spacing to improve visual hierarchy and readability.
-
-## Tools Used
-- HTML5 / CSS3 (Flexbox)
-- Browser Developer Tools
-
-## Proof of Work
-- [Freelancer Profile Cards Flexbox Alignment](./freelancer-cards-flexbox.png)
-- [Homepage Section Spacing Update](./homepage-section-spacing.png)
-- [Responsive Layout Verification](./responsive-layout-check.png)
+I worked on arranging the different sections of the Zonke.me website. I looked at how the freelancer profile cards and other content were displayed on the page. I used Flexbox to help position the content and make the layout easier to follow. I also checked how the sections appeared on the page to make sure the information was easy to find. This gave me more practice with Flexbox and arranging content on a website.

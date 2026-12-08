@@ -1,13 +1,6 @@
-# Daily Log — 2026-10-12
+# 12 10 2026
 
-## Tasks Completed
-- Configured and launched the Zonke web application locally using `php artisan serve`.
-- Verified end-to-end local routing across both the Home and Blogs pages prior to implementing UI changes.
+I set up the Zonke website on my computer using Laravel (php artisan serve) and ran it locally. I opened it in my browser to see if it was working properly, checking that I could access both the home page and the Blogs page without errors. This helped me learn how to run a website locally on my computer and verify that it works before making changes.
 
-## Tools Used
-- PHP / Laravel (`php artisan serve`)
-- Web Browser
-
-## Proof of Work
 - [Zonke Local Server Home Page](./laravel-local-server-home.png)
 - [Zonke Local Server Blogs Page](./zonke-blogs-page-local.png)

@@ -1,14 +1,3 @@
-# Daily Log — 2026-09-25
+# 25 09 2026
 
-## Tasks Completed
-- Audited the Zonke.me blog codebase and Laravel Blade templates (`blog.blade.php`).
-- Mapped how article titles, images, and descriptions are rendered dynamically on the front end.
-
-## Tools Used
-- Laravel Blade Templates
-- Code Editor / Browser DevTools
-
-## Proof of Work
-- [Zonke Blog Blade Template Structure](./zonke-blog-blade-structure.png)
-- [Blog Article Card Rendering](./zonke-blog-card-rendering.png)
-- [Front-End Markup Inspection](./zonke-blog-markup-inspection.png)
+I updated the main landing page of the Zonke.me website by removing the "Our Latest Blog Post" section. I located the `blog.blade.php` template file inside `resources/views/templates/basic/sections/` and commented out the section markup so that the blog grid no longer displays on the home page while keeping the original code preserved for future use.
