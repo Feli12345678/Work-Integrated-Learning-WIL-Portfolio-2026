@@ -1,7 +1,7 @@
 # Daily Log — 2026-10-05
 
 ## Tasks Completed
-- Replaced legacy "Olance" / "OLACE" branding with "Zonke" inside the homepage Facility section (`facility.blade.php`).
+- Updated some of the old "Olance" names to "Zonke" in the website files, including facility.blade.php and faq.blade.php. I also made some changes to the page layouts.
 - Updated the main heading from "How's Olance is Different" to "How Zonke is Different" across `facility.content` and `facility.element`.
 - Verified updated branding and headings on the local development server.
 
