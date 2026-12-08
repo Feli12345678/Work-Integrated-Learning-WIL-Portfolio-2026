@@ -9,6 +9,7 @@
 - **WIL Period:** September 2026 – November 2026
 - **Supervisor:** Mr Bernard Sibanda
 
+
 ## Professional Introduction
 
 I am an Information Technology student at Richfield Graduate Institute of Technology, currently doing my Work-Integrated Learning (WIL) at Tobb Technologies. During my time at the company, I have had the opportunity to learn and gain practical experience in different areas of IT, including software development, website customisation, hardware testing, computer investigations and blockchain technology.
@@ -21,11 +22,16 @@ This portfolio contains the work I completed during my WIL placement, the projec
 
 ## At a Glance
 
-| Metric | Details |
+## WIL Summary
+
+| Category | Details |
 | :--- | :--- |
-| **Projects Delivered** | 4 (`Zonke-Contribution`, `Computer-Investigations`, `Hardware-Testing-Report`, `Tobb-Marketing-Campaign`) |
-| **Working Days Logged** | 20 Days (`2026-09-11` to `2026-11-13`) |
-| **Tech Stack** | Laravel Blade, PHP, JavaScript, HTML5, CSS3 (Flexbox), Linux Diagnostics (`lscpu`, `htop`, `smartctl`), Git & GitHub |
+| **Projects Delivered** | 4 Projects: Zonke.me Website Development, Computer System Investigation, Hardware Testing, Tobb Technologies Digital Marketing Campaign |
+| **Working Days Logged** | 20 Days (11 September – 13 November 2026) |
+| **Programming Languages** | PHP, JavaScript, HTML, Haskell |
+| **Web Development** | Laravel, Blade, CSS3, Flexbox |
+| **Other Tools** | Linux (`lscpu`, `htop`, `smartctl`), Git and GitHub |
+| **Blockchain Technology** | Cardano, CoxyWallet, Cardano Preprod |
 
 ---
 
