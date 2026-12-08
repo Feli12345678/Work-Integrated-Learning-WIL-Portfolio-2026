@@ -37,9 +37,9 @@ This portfolio contains the work I completed during my WIL placement, the projec
 
 ## Featured Proof of Work
 
-| Autocomplete Blog Search | Save Article  | Cardano Preprod Task Verifier |
+| Autocomplete Blog Search | Save Article  | Recent Blog Articles |
 | :---: | :---: | :---: |
-| ![Autocomplete Search](./assets/zonke-autocomplete-search.png) | ![Save Article](./assets/zonke-save-article.png) | 
+| ![Autocomplete Search](./assets/zonke-autocomplete-search.png) | ![Save Article](./assets/zonke-save-article.png) | ![Recent Blog Articles](./assets/zonke-recent-articles.png) | 
 
 ---
 
