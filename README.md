@@ -1,13 +1,13 @@
 # Work-Integrated Learning (WIL) Portfolio — Felicity Mashaba
 
- **Name:** Felicity Lungelo Mashaba
- **Qualification**: Higher Certificate in Information Technology
- **Institution**: Richfield Graduate Institute of Technology
- **Position**: Student IT Software Developer
- **Placement:** Tobb Technologies (Pty) Ltd
- **Location**: 7 Gold Reef Road, Ormonde, 2190. Johannesburg, South Africa
- **WIL Period:** September 2026 – November 2026
- **Supervisor:** Mr Bernard Sibanda
+**Name:** Felicity Lungelo Mashaba<br>
+**Qualification:** Higher Certificate in Information Technology<br>
+**Institution:** Richfield Graduate Institute of Technology<br>
+**Position:** Student IT Software Developer<br>
+**Placement:** Tobb Technologies (Pty) Ltd<br>
+**Location:** 7 Gold Reef Road, Ormonde, 2190, Johannesburg, South Africa<br>
+**WIL Period:** September 2026 – November 2026<br
+**Supervisor:** Mr Bernard Sibanda<br>
 
 
 ## Professional Introduction
