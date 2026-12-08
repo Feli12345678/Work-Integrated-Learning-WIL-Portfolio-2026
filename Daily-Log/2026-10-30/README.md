@@ -1,16 +1,3 @@
-# Daily Log — 2026-10-30
+# 30 10 2026
 
-## Tasks Completed
-- Planned and executed a digital marketing campaign for Tobb Technologies targeting prospective business clients.
-- Created social media copy, drafted outbound email templates, designed promotional graphics with company contact details, and published campaign assets to GitHub.
-
-## Tools Used
-- Graphic Design & Digital Marketing Tools
-- Copywriting / Email Campaign Templates
-- Git & GitHub
-
-## Proof of Work
-- Repository Evidence: [Tobb Marketing Campaign](https://github.com/Feli12345678/Tobb-marketing-campaign)
-- [Promotional Graphic Asset](./tobb-promotional-graphic.png)
-- [Social Media Copy & Post Schedule](./tobb-social-media-copy.png)
-- [Client Outreach Email Template](./tobb-outreach-email.png)
+I created a digital marketing campaign to help promote Tobb Technologies and its services. I planned the campaign by considering the type of customers the company wanted to reach. I prepared social media captions, wrote an email for potential customers and designed a promotional graphic, included the company's contact details in the promotional material and saved my work in a GitHub repository. This task helped me improve my skills in content creation, graphic design and communication. Evidence of the work completed is available on https://github.com/Feli12345678/Tobb-marketing-campaign

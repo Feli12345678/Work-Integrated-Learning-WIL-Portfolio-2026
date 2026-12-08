@@ -1,14 +1,3 @@
-# Daily Log — 2026-10-19
+# 19 10 2026
 
-## Tasks Completed
-- Audited the Zonke.me Blogs listing and article detail flows to identify UI/UX bottlenecks.
-- Documented layout, navigation, and readability improvements prior to front-end refactoring.
-
-## Tools Used
-- Zonke.me Web Application
-- Browser Developer Tools
-
-## Proof of Work
-- [Zonke Blogs Listing Layout Audit](./zonke-blogs-listing-audit.png)
-- [Article Detail View Inspection](./zonke-article-detail-audit.png)
-- [UI Improvement Checklist](./zonke-blog-ui-checklist.png)
+I went through the Zonke.me Blogs page to see how the articles were displayed. I looked at the article titles, pictures and descriptions, as well as how users could open each article. I also checked how everything was arranged on the page and noted a few areas that could be improved. This helped me understand the existing blog page before making further changes.
