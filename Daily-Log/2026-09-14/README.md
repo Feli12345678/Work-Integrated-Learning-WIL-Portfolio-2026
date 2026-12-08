@@ -1,20 +1,5 @@
-# Daily Log — 2026-09-14
+# 14 September 2026
 
-## Tasks Completed
-- Conducted a full hardware and system investigation on a Dell Vostro 260 workstation.
-- Audited CPU, RAM, and storage device specifications using Linux diagnostic utilities.
-- Inspected operating system details, installed packages, security settings, and network configuration.
-- Documented hardware and system audit findings in the `Computer-Investigations` repository.
+I carried out a computer system investigation on the Dell Vostro 260 systems to examine the hardware and software setup. I identified the main components—including the Intel Core i5-2400 CPU, 4 GB DDR3 RAM, and 500 GB Seagate HDD—and checked the Ubuntu 24.04.1 LTS operating system, startup performance (`systemd-analyze`), security settings (`lynis`), and network configuration using Linux diagnostic tools (`lscpu`, `htop`, `smartctl`, `stress`). This practical task helped me apply what I had learned about computer hardware and system diagnostics.
 
-## Tools Used
-- `lscpu`
-- `htop`
-- `smartctl`
-- Linux Terminal / System Diagnostic Utilities
-- Git & GitHub
-
-## Proof of Work
-- Repository Evidence: [Computer-Investigations Repository](https://github.com/Feli12345678/Computer-Investigations)
-- [Hardware & CPU Audit Output](./lscpu-hardware-audit.png)
-- [System Resource Monitor (`htop`)](./htop-resource-monitor.png)
-- [Storage Health Check (`smartctl`)](./smartctl-storage-check.png)
+**Evidence:** [Computer-Investigations Repository](https://github.com/Feli12345678/Computer-Investigations)

@@ -1,19 +1,10 @@
-# Daily Log — 2026-09-11
+# 11 September 2026
 
-## Tasks Completed
-- Configured CoxyWallet on the Cardano Preprod test network.
-- Executed tADA transactions across two distinct wallet addresses.
-- Minted test tokens and traded digital assets (music and video) on Coxy Market.
-- Completed 18 out of 20 verification tasks using the Task Verifier.
+I used CoxyWallet on the Cardano Preprod test network to practise making blockchain transactions. I sent tADA to two different wallet addresses, minted tokens and bought and sold digital assets such as music and videos on Coxy Market. Using the Task Verifier, I completed 18 out of 20 tasks. This gave me practical experience using a Cardano wallet and managing digital assets.
 
-## Tools Used
-- CoxyWallet
-- Cardano Preprod Test Network
-- Coxy Market
-- Task Verifier
+**Evidence:** Attached CoxyWallet Preprod transaction and Task Verifier screenshots in this folder.
 
-## Proof of Work
-- [CoxyWallet Preprod Setup](./coxywallet-preprod-setup.png)
+- [CoxyWallet Preprod Network Setup](./coxywallet-preprod-setup.png)
 - [tADA Wallet Transfer](./tada-wallet-transfer.png)
 - [Coxy Market Digital Assets](./coxy-market-digital-assets.png)
-- [Task Verifier Results (18/20)](./task-verifier-completed.png)
+- [Task Verifier Results (18/20 Completed)](./task-verifier-completed.png)
