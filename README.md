@@ -3,11 +3,11 @@
 - **Name:** Felicity Lungelo Mashaba
 - **Qualification**: Higher Certificate in Information Technology
 - **Institution**: Richfield Graduate Institute of Technology
-- **Position**: Student Software Developer
+- **Position**: Student IT Software Developer
 - **Placement:** Tobb Technologies (Pty) Ltd
-- **Location**: Ormonde, Johannesburg, South Africa
+- **Location**: 7 Gold Reef Road, Ormonde, 2190. Johannesburg, South Africa
 - **WIL Period:** September 2026 – November 2026
-- **Supervisor:** Mr Sibanda
+- **Supervisor:** Mr Bernard Sibanda
 
 ## Professional Introduction
 
@@ -34,15 +34,6 @@ This portfolio contains the work I completed during my WIL placement, the projec
 | Autocomplete Blog Search | Save Article  | Cardano Preprod Task Verifier |
 | :---: | :---: | :---: |
 | ![Autocomplete Search](./assets/zonke-autocomplete-search.png) | ![Save Article](./assets/zonke-save-article.png) | 
-
----
-
-## Portfolio Index
-- [**Daily-Log/**](./Daily-Log) — 20 structured daily logs (`YYYY-MM-DD`) with screenshots and proof of work.
-- [**Projects/**](./Projects) — Detailed project breakdowns, problem statements, roles, and outcomes.
-- [**Documentation/**](./Documentation) — Technical audits, hardware test reports, and UX specifications.
-- [**Final-Report/**](./Final-Report) — Comprehensive WIL summary linking deliverables to daily evidence.
-- [**assets/**](./assets) — Visual screenshots and media featured in this portfolio.
 
 ---
 
