@@ -1,14 +1,7 @@
-# Daily Log — 2026-11-09
+# 09 11 2026
 
-## Tasks Completed
-- Developed a Save Article bookmark feature on the Zonke.me blog article page using browser `localStorage`.
-- Implemented dynamic button state updates (`Save` / `Saved`) when articles are bookmarked or removed.
+I developed a Save Article button to the blog article page so that users could save articles they wanted to read again. The saved articles are stored in the browser so that users can access them again later. The button changes when an article is saved or removed. This helped me understand how interactive features can improve the user experience of a website.
 
-## Tools Used
-- JavaScript (`localStorage` API)
-- Laravel Blade / CSS
-
-## Proof of Work
 - [Save Article Button UI](./save-article-button-ui.png)
 - [Browser `localStorage` Persistence Check](./save-article-localstorage.png)
 - [Saved State Toggle Verification](./saved-article-state-toggle.png)

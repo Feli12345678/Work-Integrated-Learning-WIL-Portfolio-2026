@@ -1,12 +1,5 @@
-# Daily Log — 2026-11-06
+# 06 11 2026
 
-## Tasks Completed
-- Built an autocomplete search feature on the Zonke.me Blogs page to filter articles by title and keywords in real time.
-- Tested live search suggestions across published blog articles.
+I implemented an autocomplete search feature to the Blogs section of the Zonke.me website so that users could find articles more easily. The search bar displays suggestions from the available blog article titles as users type. Users can also enter keywords to search for articles. This helped me understand how search features can make it easier for users to find information on a website.
 
-## Tools Used
-- JavaScript / HTML / CSS
-- Laravel Blade
-
-## Proof of Work
 - [Blog Autocomplete Search Suggestions](./blog-autocomplete-search.png)
