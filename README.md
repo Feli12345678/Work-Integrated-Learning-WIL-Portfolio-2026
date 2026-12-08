@@ -31,7 +31,7 @@ This portfolio contains the work I completed during my WIL placement, the projec
 | **Programming Languages** | PHP, JavaScript, HTML, Haskell |
 | **Web Development** | Laravel, Blade, CSS3, Flexbox |
 | **Other Tools** | Linux (`lscpu`, `htop`, `smartctl`), Git and GitHub |
-| **Blockchain Technology** | Cardano, CoxyWallet, Cardano Preprod |
+| **Blockchain Technology** | Cardano, CoxyWallet |
 
 ---
 
