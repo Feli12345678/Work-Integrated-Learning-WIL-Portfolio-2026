@@ -1,7 +1,7 @@
 # 09 11 2026
 
-I developed a Save Article button to the blog article page so that users could save articles they wanted to read again. The saved articles are stored in the browser so that users can access them again later. The button changes when an article is saved or removed. This helped me understand how interactive features can improve the user experience of a website.
+I added a Save Article button on the blog article page by updating the Laravel Blade files (blog_details.blade.php and blogs.blade.php). The feature allows users to save articles they want to read again later. I used JavaScript localStorage to keep the saved articles in the browser, even after refreshing the page. I tested the feature by saving an article, refreshing the page to check if it was still saved, and then removing it from the saved list. This helped me learn how to add useful features to a website.
 
-- [Save Article Button UI](./save-article-button-ui.png)
-- [Browser `localStorage` Persistence Check](./save-article-localstorage.png)
-- [Saved State Toggle Verification](./saved-article-state-toggle.png)
+**Evidence:** - [Save Article Button UI](./save-article-button-ui.png)
+              - [Browser `localStorage` Persistence Check](./save-article-localstorage.png)
+              - [Saved State Toggle Verification](./saved-article-state-toggle.png)
