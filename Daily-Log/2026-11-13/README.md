@@ -1,5 +1,6 @@
 # 13 11 2026
 
-I created  a section to the Zonke.me blog to display the latest articles so that users could find articles more easily. The section displays each article's picture and title. I checked the section in my browser to see if the articles were displaying correctly. This helped me gain more experience in displaying blog content on a website.
+I added a Latest Articles section to the Zonke.me blog by updating the blog controller and blog Blade PHP view. The section shows recent articles in a grid with their pictures and titles so users can find them more easily. I opened the blog page on my local server (\`http\://127.0.0.1:8002/blogs\`) to check that the pictures and titles appeared correctly. This helped me learn more about working with Laravel and adding content to a website.
 
-- [Recent Articles Section Live View](./recent-articles-section.png)
+
+**Evidence:** - [Recent Articles Section Live View](./recent-articles-section.png)
