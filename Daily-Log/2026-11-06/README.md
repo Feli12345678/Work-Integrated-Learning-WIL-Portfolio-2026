@@ -1,5 +1,5 @@
 # 06 11 2026
 
-I implemented an autocomplete search feature to the Blogs section of the Zonke.me website so that users could find articles more easily. The search bar displays suggestions from the available blog article titles as users type. Users can also enter keywords to search for articles. This helped me understand how search features can make it easier for users to find information on a website.
+I built an autocomplete search feature for the blog section of the Zonke redevelopment, a Laravel/PHP site, so that users could find articles more easily. I updated the `blogs.blade.php` view and used JavaScript to display matching article suggestions below the search bar as users type. This allows users to find articles without having to type the full title. I tested the search feature in the browser by typing part of an article title and checking whether matching suggestions appeared.
 
-- [Blog Autocomplete Search Suggestions](./blog-autocomplete-search.png)
+**Evidence:** - [Blog Autocomplete Search Suggestions](./blog-autocomplete-search.png)
