@@ -1,3 +1,5 @@
 # 26 10 2026
 
-I explored ideas for improving the Zonke.me blog section, focusing on how users could interact with the articles. I considered features that could make it easier to search for articles, return to previous pages and keep track of useful content. I recorded these ideas to help guide the blog development work. This helped me think about how additional features could improve the user experience.
+I planned three features for the blog section of the Zonke redevelopment, a Laravel/PHP website. These included an autocomplete search bar to help users find articles, a Back button on the article page to make navigation easier, and a Save Article feature using localStorage so users could save articles to read later. I noted what each feature would do and which files would be involved, including blogs.blade.php, blog_details.blade.php and JavaScript. I saved the plan in a Markdown file called blog-feature-plan.md.
+
+**Evidence:**
