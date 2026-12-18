@@ -1,3 +1,7 @@
 # 28 09 2026
 
-I updated the main landing page of the Zonke.me website by removing the "Our Latest Blog Post" section. I located the `blog.blade.php` template file inside `resources/views/templates/basic/sections/` and commented out the section markup so that the blog grid no longer displays on the home page while keeping the original code preserved for future use.
+I checked the homepage of the Zonke redevelopment, a Laravel/PHP website, after hiding the "Our Latest Blog Post" section. I reloaded the homepage in the browser and confirmed that the blog grid was no longer displayed and that the other sections were still showing properly. I also checked resources/views/templates/basic/sections/blog.blade.php to make sure the original blog section was still commented out and could be restored if needed.
+
+**Evidence:**
+- Before Homepage Layout 
+- After Homepage Layout 
