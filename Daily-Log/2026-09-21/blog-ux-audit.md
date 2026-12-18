@@ -23,3 +23,6 @@ Based on what I found, I identified the following changes for the blog redesign:
 
 
 
+![Original Blogs Page Layout](./Screenshot%202026.png)
+
+
