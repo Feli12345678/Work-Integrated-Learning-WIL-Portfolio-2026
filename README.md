@@ -45,7 +45,7 @@ This portfolio contains the work I completed during my WIL placement, the projec
 
 ## Projects and Contributions
 
-- [**Zonke.me Website Developme**](./Projects/Zonke-Contribution) — Worked on improving the Zonke website, mainly the blog section. The changes included a Back button, search suggestions, saving articles and showing recently viewed articles.
+- [**Zonke.me Website Development**](./Projects/Zonke-Contribution) — Worked on improving the Zonke website, mainly the blog section. The changes included a Back button, search suggestions, saving articles and showing recently viewed articles.
 
 - [**Computer Investigation**](./Projects/Computer-Investigations) — Checked the hardware and software on office computers. I also looked at their security, network connections and possible causes of slow performance.
 
